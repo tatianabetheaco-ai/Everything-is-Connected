@@ -1,117 +1,346 @@
 
-// ==========================================
-// EVERYTHING IS CONNECTED
-// Main JavaScript File
-// ==========================================
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap');
 
+:root {
+    --forest: #142c24;
+    --deep: #0c1d18;
+    --sage: #a5b99a;
+    --cream: #f1eee4;
+    --gold: #d6b77a;
+    --muted: #a9b5a9;
+}
 
-// 1. WELCOME MESSAGE
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
 
-document.addEventListener("DOMContentLoaded", () => {
+html {
+    scroll-behavior: smooth;
+}
 
-    console.log("Welcome to Everything Is Connected!");
+body {
+    background: var(--deep);
+    color: var(--cream);
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+}
 
-});
+/* HEADER */
 
+.site-header {
+    width: 100%;
+    padding: 25px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--deep);
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+}
 
-// 2. SCROLL REVEAL ANIMATIONS
+.logo {
+    color: var(--cream);
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
 
-const revealElements = document.querySelectorAll(
-    ".introduction, .explore-card, .threats-section, .impact-section"
-);
+.logo span {
+    color: var(--sage);
+}
 
-const revealObserver = new IntersectionObserver((entries) => {
+.navigation {
+    display: flex;
+    gap: 35px;
+}
 
-    entries.forEach((entry) => {
+.navigation a {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 0.85rem;
+    transition: color 0.3s ease;
+}
 
-        if (entry.isIntersecting) {
+.navigation a:hover {
+    color: var(--gold);
+}
 
-            entry.target.classList.add("visible");
+/* HERO SECTION */
 
-            revealObserver.unobserve(entry.target);
+.hero {
+    min-height: 85vh;
+    padding: 100px 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
 
-        }
+    background:
+        linear-gradient(90deg, rgba(12,29,24,0.95), rgba(12,29,24,0.55)),
+        url('https://images.unsplash.com/photo-1448375240586-882707db888b')
+        center/cover no-repeat;
+}
 
-    });
+.hero-content {
+    max-width: 800px;
+    position: relative;
+    z-index: 1;
+}
 
-}, {
-    threshold: 0.15
-});
+.eyebrow {
+    color: var(--sage);
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
 
-revealElements.forEach((element) => {
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(3.5rem, 9vw, 7.5rem);
+    line-height: 1.05;
+    font-weight: 500;
+    margin-bottom: 30px;
+}
 
-    element.classList.add("reveal");
+.hero h1 span {
+    color: var(--sage);
+    font-style: italic;
+}
 
-    revealObserver.observe(element);
+.hero-description {
+    color: #d0d6ce;
+    max-width: 520px;
+    font-size: 1.05rem;
+    margin-bottom: 35px;
+}
 
-});
+.hero-button {
+    display: inline-block;
+    background: var(--sage);
+    color: var(--deep);
+    padding: 15px 25px;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 0.85rem;
+    transition: all 0.3s ease;
+}
 
+.hero-button:hover {
+    background: var(--gold);
+    transform: translateY(-3px);
+}
 
-// 3. INTERACTIVE EXPLORATION CARDS
+.hero-note {
+    position: absolute;
+    right: 8%;
+    bottom: 35px;
+    color: var(--muted);
+    font-size: 0.75rem;
+    max-width: 180px;
+}
 
-const explorationCards = document.querySelectorAll(".explore-card");
+.hero-note span {
+    color: var(--gold);
+    display: block;
+    margin-bottom: 8px;
+}
 
-explorationCards.forEach((card) => {
+/* INTRODUCTION */
 
-    card.addEventListener("click", () => {
+.introduction {
+    padding: 120px 12%;
+    text-align: center;
+    background: var(--cream);
+    color: var(--forest);
+}
 
-        const title = card.querySelector("h3").textContent;
+.introduction .eyebrow {
+    color: #647b62;
+}
 
-        alert(
-            "You've selected " + title +
-            "! More biodiversity experiences are coming soon."
-        );
+.introduction h2,
+.explore-section h2,
+.threats-section h2,
+.impact-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2.5rem, 5vw, 4.5rem);
+    font-weight: 500;
+    line-height: 1.15;
+    margin-bottom: 25px;
+}
 
-    });
+.introduction h2 span {
+    font-style: italic;
+    color: #71886b;
+}
 
-    card.setAttribute("tabindex", "0");
+.introduction > p:last-child {
+    max-width: 650px;
+    margin: 0 auto;
+    color: #526157;
+}
 
-    card.setAttribute("role", "button");
+/* EXPLORATION SECTION */
 
-    card.addEventListener("keydown", (event) => {
+.explore-section {
+    padding: 110px 8%;
+    background: var(--forest);
+}
 
-        if (event.key === "Enter" || event.key === " ") {
+.explore-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 50px;
+}
 
-            event.preventDefault();
+.explore-card {
+    padding: 40px 30px;
+    min-height: 260px;
+    border: 1px solid rgba(255,255,255,0.15);
+    background: rgba(255,255,255,0.03);
+    transition: all 0.3s ease;
+}
 
-            card.click();
+.explore-card:hover {
+    background: rgba(165,185,154,0.12);
+    transform: translateY(-6px);
+    border-color: var(--sage);
+}
 
-        }
+.explore-card span {
+    color: var(--gold);
+    font-size: 0.8rem;
+}
 
-    });
+.explore-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.8rem;
+    margin: 30px 0 12px;
+}
 
-});
+.explore-card p {
+    color: var(--muted);
+    font-size: 0.9rem;
+}
 
+/* THREATS SECTION */
 
-// 4. NAVIGATION LINK INTERACTIONS
+.threats-section {
+    padding: 110px 10%;
+    background: #e9e6da;
+    color: var(--forest);
+}
 
-const navigationLinks = document.querySelectorAll(".navigation a");
+.threats-section .eyebrow {
+    color: #71886b;
+}
 
-navigationLinks.forEach((link) => {
+.threats-section > p:not(.eyebrow) {
+    max-width: 600px;
+    color: #526157;
+}
 
-    link.addEventListener("click", () => {
+.threat-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 45px;
+}
 
-        console.log("Navigating to: " + link.textContent);
+.threat-list p {
+    padding: 25px;
+    border-left: 3px solid #71886b;
+    background: rgba(20,44,36,0.06);
+    font-weight: 600;
+}
 
-    });
+/* IMPACT SECTION */
 
-});
+.impact-section {
+    padding: 120px 10%;
+    text-align: center;
+    background: var(--deep);
+}
 
+.impact-section > p:not(.eyebrow) {
+    max-width: 600px;
+    margin: 0 auto 35px;
+    color: var(--muted);
+}
 
-// 5. FOOTER YEAR
+/* FOOTER */
 
-const footer = document.querySelector("footer");
+footer {
+    padding: 35px 7%;
+    text-align: center;
+    border-top: 1px solid rgba(255,255,255,0.1);
+    color: var(--muted);
+    font-size: 0.8rem;
+}
 
-if (footer) {
+footer p:first-child {
+    color: var(--cream);
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 8px;
+}
 
-    const year = new Date().getFullYear();
+/* MOBILE RESPONSIVENESS */
 
-    const yearText = document.createElement("p");
+@media (max-width: 768px) {
 
-    yearText.textContent = "© " + year + " Everything Is Connected.";
+    .site-header {
+        flex-direction: column;
+        gap: 20px;
+    }
 
-    footer.appendChild(yearText);
+    .navigation {
+        gap: 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
 
+    .hero {
+        min-height: 75vh;
+        padding: 80px 7%;
+    }
+
+    .hero-note {
+        display: none;
+    }
+
+    .explore-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .threat-list {
+        grid-template-columns: 1fr;
+    }
+
+    .introduction,
+    .explore-section,
+    .threats-section,
+    .impact-section {
+        padding: 80px 7%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+    }
 }
 
 /* ==========================================
