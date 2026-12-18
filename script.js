@@ -600,3 +600,182 @@ footer a:hover {
     }
 
 }
+
+/* ==========================================
+   INTERACTIVE ECOSYSTEM EXPLORER
+========================================== */
+
+const ecosystemData = {
+
+    rainforest: {
+        name: "Tropical Rainforest",
+        subtitle: "A world of incredible biodiversity",
+        description: "Tropical rainforests are warm, humid environments that support an extraordinary variety of life. Their layered vegetation creates habitats for thousands of species.",
+        species: [
+            "Jaguar — apex predator",
+            "Three-toed sloth — herbivore",
+            "Toucan — fruit eater and seed disperser",
+            "Poison dart frog — insectivore",
+            "Kapok tree — primary producer"
+        ],
+        connection: "Trees provide shelter and food. Sloths and other animals depend on vegetation, while toucans spread seeds that help forests regenerate. Jaguars help regulate populations of other animals.",
+        threat: "Deforestation for agriculture, logging, and development destroys habitats and breaks apart ecological connections.",
+        action: "Support sustainable products, protect forest habitats, and learn about organizations working to conserve tropical rainforests."
+    },
+
+    ocean: {
+        name: "Ocean",
+        subtitle: "Life beneath the surface",
+        description: "Ocean ecosystems include coral reefs, open water, deep seas, and coastal habitats. They support an enormous diversity of marine organisms.",
+        species: [
+            "Sea turtle — consumer",
+            "Coral — reef-building animal",
+            "Shark — predator",
+            "Phytoplankton — primary producer",
+            "Parrotfish — algae grazer"
+        ],
+        connection: "Phytoplankton support marine food webs. Parrotfish graze on algae, helping maintain coral reef balance. Coral reefs provide shelter for many marine species.",
+        threat: "Ocean warming, pollution, overfishing, and ocean acidification threaten marine biodiversity.",
+        action: "Reduce plastic waste, make sustainable seafood choices, and support marine conservation."
+    },
+
+    grassland: {
+        name: "Grassland",
+        subtitle: "An ecosystem built on open spaces",
+        description: "Grasslands are dominated by grasses and other low-growing plants. They support large grazing animals, predators, insects, and underground organisms.",
+        species: [
+            "African elephant — herbivore",
+            "Lion — predator",
+            "Zebra — grazer",
+            "Termite — decomposer",
+            "Native grasses — primary producers"
+        ],
+        connection: "Grasses feed grazing animals. Predators help regulate herbivore populations, while decomposers return nutrients to the soil.",
+        threat: "Agricultural expansion, habitat fragmentation, overgrazing, and invasive plants can disrupt grassland ecosystems.",
+        action: "Protect native grasslands, plant native species, and support habitat restoration projects."
+    },
+
+    forest: {
+        name: "Temperate Forest",
+        subtitle: "A changing world through the seasons",
+        description: "Temperate forests experience distinct seasons and contain trees that provide food, shelter, and habitats for a wide range of organisms.",
+        species: [
+            "White-tailed deer — herbivore",
+            "Red fox — predator and omnivore",
+            "Oak tree — primary producer",
+            "Honey mushroom — decomposer",
+            "Woodpecker — insectivore"
+        ],
+        connection: "Oak trees provide food and shelter. Deer eat vegetation, foxes prey on smaller animals, and fungi decompose dead material, returning nutrients to the soil.",
+        threat: "Deforestation, urban development, invasive species, and climate change threaten forest habitats.",
+        action: "Plant native trees, protect woodland habitats, and remove invasive plants responsibly."
+    }
+
+};
+
+
+// CREATE THE INFORMATION WINDOW
+
+const ecosystemDialog = document.createElement("dialog");
+
+ecosystemDialog.className = "ecosystem-dialog";
+
+ecosystemDialog.innerHTML = `
+    <button class="dialog-close" aria-label="Close window">
+        &times;
+    </button>
+
+    <div class="dialog-content">
+        <p class="eyebrow">ECOSYSTEM FIELD GUIDE</p>
+
+        <h2 class="dialog-title"></h2>
+
+        <p class="dialog-subtitle"></p>
+
+        <p class="dialog-description"></p>
+
+        <h3>Meet the inhabitants</h3>
+
+        <ul class="dialog-species"></ul>
+
+        <h3>Everything is connected</h3>
+
+        <p class="dialog-connection"></p>
+
+        <h3>The biodiversity threat</h3>
+
+        <p class="dialog-threat"></p>
+
+        <h3>What can we do?</h3>
+
+        <p class="dialog-action"></p>
+    </div>
+`;
+
+document.body.appendChild(ecosystemDialog);
+
+
+// OPEN THE SELECTED ECOSYSTEM
+
+document.querySelectorAll(".ecosystem-card").forEach((card) => {
+
+    card.addEventListener("click", () => {
+
+        const ecosystem = ecosystemData[card.dataset.ecosystem];
+
+        if (!ecosystem) return;
+
+        ecosystemDialog.querySelector(".dialog-title").textContent =
+            ecosystem.name;
+
+        ecosystemDialog.querySelector(".dialog-subtitle").textContent =
+            ecosystem.subtitle;
+
+        ecosystemDialog.querySelector(".dialog-description").textContent =
+            ecosystem.description;
+
+        ecosystemDialog.querySelector(".dialog-connection").textContent =
+            ecosystem.connection;
+
+        ecosystemDialog.querySelector(".dialog-threat").textContent =
+            ecosystem.threat;
+
+        ecosystemDialog.querySelector(".dialog-action").textContent =
+            ecosystem.action;
+
+        const speciesList = ecosystemDialog.querySelector(".dialog-species");
+
+        speciesList.replaceChildren();
+
+        ecosystem.species.forEach((species) => {
+
+            const item = document.createElement("li");
+
+            item.textContent = species;
+
+            speciesList.appendChild(item);
+
+        });
+
+        ecosystemDialog.showModal();
+
+    });
+
+});
+
+
+// CLOSE THE WINDOW
+
+ecosystemDialog.querySelector(".dialog-close").addEventListener("click", () => {
+
+    ecosystemDialog.close();
+
+});
+
+ecosystemDialog.addEventListener("click", (event) => {
+
+    if (event.target === ecosystemDialog) {
+        ecosystemDialog.close();
+    }
+
+});
