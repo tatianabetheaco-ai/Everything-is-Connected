@@ -136,7 +136,7 @@ forest: {
         "Eastern Gray Squirrel",
                "Honey Mushroom"
     ]
-};
+},
 
     // ECOSYSTEM POP-UP
 
