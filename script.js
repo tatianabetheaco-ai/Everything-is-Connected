@@ -165,11 +165,11 @@ const speciesProfiles = {
 
         image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/On%C3%A7a_do_Pantanal.jpg/960px-On%C3%A7a_do_Pantanal.jpg"
     },
-    "Barid's Tapiir": {
+    "Baird's Tapiir": {
         scientificName: "Tapirus bairdii",
         subtitle: "THE FOREST GARDENER",
 
-        descrpition: "Barid's tapir is the largest land mammal native to Central America. Despite its unusal appearance, it plays an importat role in keeping rainforests healthy.",
+        description: "Baird's tapir is the largest land mammal native to Central America. Despite its unusual appearance, it plays an important role in keeping forests healthy.",
         habitat: "Baird's tapirs live in tropical forests, wetlands, and other areas with dense vegetation. Their range stretches from southern Mexico through Central America into northwestern Colombia.",
 
         diet: "They are herbivores that eat leaves, fruits, twigs, and aquatic plants. Their flexible snouts help them grab food from plants.",
