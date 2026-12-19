@@ -53,7 +53,7 @@ rainforest: {
 
     species: [
         "Jaguar",
-        "Orangutan",
+        "Baird's Tapir",
         "Poison Dart Frog",
         "Harpy Eagle",
         "Three-toed Sloth",
@@ -62,43 +62,81 @@ rainforest: {
 },
 
 
-        ocean: {
-            title: "Oceans",
-            subtitle: "LIFE BENEATH THE SURFACE",
-            theme: "ocean",
-            image: "https://images.unsplash.com/photo-1779328921661-594caf7e45e3?auto=format&fit=crop&w=1600&q=85",
-            description: "Oceans cover most of Earth's surface and contain an incredible variety of life, from microscopic plankton to enormous whales.",
-            importance: "Oceans regulate global temperatures, support marine food webs, and provide habitats for countless species.",
-            threats: "Plastic pollution, overfishing, ocean warming, and coral bleaching threaten marine ecosystems.",
-            action: "Reduce plastic waste, support sustainable fishing, protect marine habitats, and help keep waterways clean.",
-            species: ["Jellyfish", "Hammerhead Shark", "Manta Ray", "Leafy Seadragon"]
-        },
+       
+ocean: {
+    title: "Oceans",
+    subtitle: "LIFE BENEATH THE SURFACE",
+    theme: "ocean",
+    image: "https://images.unsplash.com/photo-1779328921661-594caf7e45e3?auto=format&fit=crop&w=1600&q=85",
 
-        grassland: {
-            title: "Grasslands",
-            subtitle: "WHERE WILDLIFE ROAMS",
-            theme: "grassland",
-            image: "https://images.unsplash.com/photo-1760715752598-eac7633b472d?auto=format&fit=crop&w=1600&q=85",
-            description: "Grasslands are open landscapes dominated by grasses and wildflowers. They support large grazing animals, predators, and countless smaller organisms.",
-            importance: "Grasslands store carbon in their soils, support pollinators, and provide food and shelter for wildlife.",
-            threats: "Agricultural expansion, habitat fragmentation, overgrazing, and invasive species threaten grasslands.",
-            action: "Protect native grasslands, plant native wildflowers, prevent habitat destruction, and support conservation projects.",
-            species: ["American Bison", "Prairie Dog", "Cheetah", "Monarch Butterfly"]
-        },
+    description: "Covering more than 70% of Earth's surface, oceans are vast interconnected ecosystems that support life on an extraordinary scale. From microscopic plankton drifting through the water to massive marine predators, every organism plays a part in maintaining the balance of ocean life.",
 
-        forest: {
-            title: "Temperate Forests",
-            subtitle: "A WORLD OF INTERCONNECTION",
-            theme: "forest",
-            image: "https://images.unsplash.com/photo-1792517438102-4d281d6c7ae0?auto=format&fit=crop&w=1600&q=85",
-            description: "Temperate forests experience changing seasons and contain a rich variety of trees, plants, fungi, and animals.",
-            importance: "Forests absorb carbon, protect soil, filter water, and provide essential habitats for wildlife.",
-            threats: "Deforestation, urban development, wildfires, and climate change are putting forest ecosystems at risk.",
-            action: "Plant native trees, protect existing forests, reduce waste, and support local habitat restoration.",
-            species: ["White-tailed Deer", "Red Fox", "Black Bear", "Great Horned Owl"]
-        }
+    importance: "Oceans help regulate Earth's climate by absorbing heat and carbon dioxide. They produce a significant portion of the oxygen in our atmosphere through marine photosynthesis, support complex food webs, and provide food and livelihoods for millions of people. Healthy oceans are essential to the health of the entire planet.",
 
-    };
+    threats: "Plastic pollution, overfishing, destructive fishing practices, rising ocean temperatures, and ocean acidification threaten marine biodiversity. Coral bleaching and habitat destruction can disrupt entire food webs, affecting species far beyond the original damaged habitat.",
+
+    action: "Reduce single-use plastics, choose sustainably sourced seafood, support marine protected areas, participate in beach and waterway cleanups, and help spread awareness about ocean conservation.",
+
+    species: [
+    "Jellyfish",
+    "Hammerhead Shark",
+    "Manta Ray",
+    "Leafy Seadragon",
+    "Green Sea Turtle",
+    "Giant Pacific Octopus"
+]
+
+
+       
+grassland: {
+    title: "Grasslands",
+    subtitle: "WHERE WILDLIFE ROAMS",
+    theme: "grassland",
+    image: "https://images.unsplash.com/photo-1760715752598-eac7633b472d?auto=format&fit=crop&w=1600&q=85",
+
+    description: "Stretching across vast landscapes, grasslands are ecosystems dominated by grasses and other low-growing vegetation. From the African savanna to North American prairies, these open habitats support an incredible range of wildlife. Grazers, predators, insects, and plants all depend on one another to keep the ecosystem functioning.",
+
+    importance: "Grasslands store significant amounts of carbon underground, protect soil from erosion, support pollinators, and provide food and shelter for wildlife. Their vegetation also helps regulate water movement through the soil. Healthy grasslands are essential to biodiversity and climate stability.",
+
+    threats: "Agricultural expansion, urban development, overgrazing, invasive species, and climate change are destroying and fragmenting grassland habitats. When native vegetation disappears, animals lose food and shelter, soil becomes more vulnerable to erosion, and entire food webs can be disrupted.",
+
+    action: "Protect native grasslands, support sustainable agriculture, plant native grasses and wildflowers, prevent habitat destruction, and support conservation projects that protect grassland species and restore damaged habitats.",
+
+    species: [
+        "American Bison",
+        "Prairie Dog",
+        "Cheetah",
+        "Monarch Butterfly",
+        "African Elephant",
+        "Black-backed Jackal"
+    ]
+},
+
+
+forest: {
+    title: "Temperate Forests",
+    subtitle: "A WORLD OF INTERCONNECTION",
+    theme: "forest",
+    image: "https://images.unsplash.com/photo-1792517438102-4d281d6c7ae0?auto=format&fit=crop&w=1600&q=85",
+
+    description: "Temperate forests are dynamic ecosystems shaped by four distinct seasons. Their landscapes contain towering trees, flowering plants, fungi, and diverse wildlife. As temperatures change throughout the year, organisms adapt their behaviors, migration patterns, and life cycles to survive.",
+
+    importance: "Temperate forests absorb and store carbon, produce oxygen through photosynthesis, filter water, and protect soil from erosion. Fallen leaves and decaying wood return nutrients to the ground, supporting fungi, microorganisms, and new plant growth. Every layer of the forest contributes to maintaining a healthy ecosystem.",
+
+    threats: "Deforestation, urban expansion, habitat fragmentation, invasive species, pollution, and climate change threaten temperate forests. These pressures can separate wildlife populations, disrupt food webs, and prevent forests from naturally regenerating.",
+
+    action: "Protect existing forests, plant native trees, avoid introducing invasive species, reduce paper waste, support sustainable forestry, and participate in local habitat restoration projects.",
+
+    species: [
+        "White-tailed Deer",
+        "Red Fox",
+        "Black Bear",
+        "Great Horned Owl",
+        "Eastern Gray Squirrel",
+        "Honey Mushroom"
+    ]
+}
+
 
     // ECOSYSTEM POP-UP
 
