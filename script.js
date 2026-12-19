@@ -163,6 +163,8 @@ const ecosystemData = {
                     speciesList.appendChild(item);
                 });
 
+                dialog.classList.remove("theme-rainforest", "theme-ocean", "theme-grassland", "theme-forest");
+dialog.classList.add("theme-" + ecosystem.theme);
                 dialog.showModal();
             });
         });
