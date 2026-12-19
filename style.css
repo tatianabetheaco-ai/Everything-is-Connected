@@ -622,6 +622,22 @@ footer a:hover {
     padding: 55px;
 }
 
+    .dialog-species {
+        grid-template-columns: 1fr;
+    }
+
+    .species-card {
+        min-height: 80px;
+    }
+
+    .dialog-connection {
+        padding: 20px;
+    }
+
+    .dialog-section {
+        margin-top: 28px;
+    }
+
 .dialog-close {
     position: sticky;
     top: 15px;
