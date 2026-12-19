@@ -300,10 +300,10 @@ speciesCards.forEach(card => {
         ← Back to Ecosystem
     </button>
 
-    <img
+      <img
         class="dialog-image"
-        src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/On%C3%A7a_do_Pantanal.jpg/960px-On%C3%A7a_do_Pantanal.jpg"
-        alt="Jaguar resting in its natural habitat"
+        src="${profile.image}"
+        alt="${speciesName} in its natural habitat"
     >
 
     <div class="dialog-intro">
