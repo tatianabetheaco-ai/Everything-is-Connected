@@ -134,7 +134,7 @@ forest: {
         "Black Bear",
         "Great Horned Owl",
         "Eastern Gray Squirrel",
-        "Honey Mushroom"
+               "Honey Mushroom"
     ]
 };
 
