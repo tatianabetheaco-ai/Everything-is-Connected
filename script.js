@@ -139,7 +139,32 @@ forest: {
 }
 
 };
+// SPECIES PROFILES
 
+const speciesProfiles = {
+
+    "Jaguar": {
+        scientificName: "Panthera onca",
+        subtitle: "THE GUARDIAN OF THE RAINFOREST",
+
+        description: "The jaguar is the largest wild cat in the Americas and one of the rainforest's most powerful predators.",
+
+        habitat: "Jaguars live in a variety of habitats across Central and South America, including tropical rainforests, wetlands, and grasslands. They are especially associated with the Amazon rainforest.",
+
+        diet: "Jaguars are carnivores. Their diet includes deer, capybaras, peccaries, fish, turtles, and other animals.",
+
+        role: "As an apex predator, the jaguar helps regulate prey populations. This helps maintain balance throughout the rainforest food web.",
+
+        conservation: "Near Threatened. Jaguars face habitat loss, deforestation, poaching, and conflict with humans.",
+
+        facts: [
+            "Jaguars are excellent swimmers.",
+            "Their powerful jaws can crush turtle shells.",
+            "Every jaguar has a unique pattern of spots called rosettes."
+        ]
+    }
+
+};
     // ECOSYSTEM POP-UP
 
     const dialog = document.getElementById("ecosystem-dialog");
