@@ -109,6 +109,11 @@ document.addEventListener("DOMContentLoaded", () => {
                 }
 
                 dialogContent.innerHTML = `
+                <img
+    class="dialog-image"
+    src="${selectedEcosystem.image}"
+    alt="${selectedEcosystem.title} landscape"
+>
                     <p class="eyebrow">${selectedEcosystem.subtitle}</p>
 
                     <h2>${selectedEcosystem.title}</h2>
