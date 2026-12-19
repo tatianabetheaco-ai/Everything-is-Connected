@@ -40,7 +40,7 @@ document.addEventListener("DOMContentLoaded", () => {
             title: "Tropical Rainforests",
             subtitle: "THE LUNGS OF OUR PLANET",
             theme: "rainforest",
-            image: "https://images.unsplash.com/photo-1448375240586-882707db888b",
+            image: "mandy-choi-_qZ0us4az20-unsplash.jpg",
             description: "Tropical rainforests are warm, humid environments filled with extraordinary biodiversity. They provide homes for millions of species and help regulate Earth's climate.",
             importance: "Rainforests absorb carbon dioxide, store carbon, regulate rainfall, and provide habitats for countless plants and animals.",
             threats: "Deforestation, agriculture, mining, and climate change are destroying rainforest habitats.",
