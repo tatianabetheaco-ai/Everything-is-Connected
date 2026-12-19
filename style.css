@@ -671,18 +671,44 @@ footer a:hover {
     margin: 30px 0 12px;
 }
 
+
 .dialog-species {
-    list-style: none;
     display: grid;
-    gap: 10px;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 22px;
 }
 
-.dialog-species li {
-    padding: 12px 15px;
+.species-card {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 9px;
+    padding: 18px;
+    min-height: 95px;
     background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
     border-left: 3px solid var(--sage);
+    border-radius: 6px;
     color: var(--cream);
+    font-family: inherit;
+    font-size: 16px;
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.25s ease, transform 0.25s ease;
 }
+
+.species-card span {
+    color: var(--sage);
+    font-size: 12px;
+    letter-spacing: 0.5px;
+}
+
+.species-card:hover {
+    background: rgba(255,255,255,0.12);
+    transform: translateY(-3px);
+}
+
 
 @media (max-width: 600px) {
 
