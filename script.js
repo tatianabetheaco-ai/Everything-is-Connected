@@ -271,7 +271,56 @@ speciesCards.forEach(card => {
             return;
         }
 
-        console.log("Opening profile:", speciesName);
+       dialogContent.innerHTML = `
+    <button class="back-to-ecosystem" type="button">
+        ← Back to Ecosystem
+    </button>
+
+    <img
+        class="dialog-image"
+        src="https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=1600&q=85"
+        alt="Jaguar resting in its natural habitat"
+    >
+
+    <div class="dialog-intro">
+        <p class="eyebrow">${profile.subtitle}</p>
+        <h2>${speciesName}</h2>
+        <p><em>${profile.scientificName}</em></p>
+        <p>${profile.description}</p>
+    </div>
+
+    <section class="dialog-section">
+        <span class="section-number">01</span>
+        <h3>Habitat & Range</h3>
+        <p>${profile.habitat}</p>
+    </section>
+
+    <section class="dialog-section">
+        <span class="section-number">02</span>
+        <h3>Diet</h3>
+        <p>${profile.diet}</p>
+    </section>
+
+    <section class="dialog-section">
+        <span class="section-number">03</span>
+        <h3>Role in the Ecosystem</h3>
+        <p>${profile.role}</p>
+    </section>
+
+    <section class="dialog-section">
+        <span class="section-number">04</span>
+        <h3>Conservation Status</h3>
+        <p>${profile.conservation}</p>
+    </section>
+
+    <section class="dialog-section">
+        <span class="section-number">05</span>
+        <h3>Did You Know?</h3>
+        <ul>
+            ${profile.facts.map(fact => `<li>${fact}</li>`).join("")}
+        </ul>
+    </section>
+`;
 
     });
 });
