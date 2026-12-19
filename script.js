@@ -36,17 +36,31 @@ document.addEventListener("DOMContentLoaded", () => {
 
     const ecosystemData = {
 
-        rainforest: {
-            title: "Tropical Rainforests",
-            subtitle: "THE LUNGS OF OUR PLANET",
-            theme: "rainforest",
-            image: "mandy-choi-_qZ0us4az20-unsplash.jpg",
-            description: "Tropical rainforests are warm, humid environments filled with extraordinary biodiversity. They provide homes for millions of species and help regulate Earth's climate.",
-            importance: "Rainforests absorb carbon dioxide, store carbon, regulate rainfall, and provide habitats for countless plants and animals.",
-            threats: "Deforestation, agriculture, mining, and climate change are destroying rainforest habitats.",
-            action: "Protect forests, support sustainable products, restore damaged habitats, and learn about the species that depend on rainforests.",
-            species: ["Jaguar", "Orangutan", "Poison Dart Frog", "Harpy Eagle"]
-        },
+
+rainforest: {
+    title: "Tropical Rainforests",
+    subtitle: "THE LUNGS OF OUR PLANET",
+    theme: "rainforest",
+    image: "mandy-choi-_qZ0us4az20-unsplash.jpg",
+
+    description: "Beneath layers of towering trees and thick green canopies lies one of Earth's most diverse ecosystems. Tropical rainforests stay warm and humid throughout the year, supporting an incredible variety of life.",
+
+    importance: "Rainforests absorb and store enormous amounts of carbon, influence global rainfall patterns, produce oxygen through photosynthesis, and provide habitats for an extraordinary range of species. Their plants are also important sources of food and medicines.",
+
+    threats: "Deforestation for cattle ranching, agriculture, logging, mining, and infrastructure destroys rainforest habitats. Climate change also increases drought and wildfire risks, threatening species that cannot easily adapt.",
+
+    action: "Support products that are responsibly sourced, reduce unnecessary paper and wood waste, support rainforest conservation, and spread awareness about the importance of protecting tropical habitats.",
+
+    species: [
+        "Jaguar",
+        "Orangutan",
+        "Poison Dart Frog",
+        "Harpy Eagle",
+        "Three-toed Sloth",
+        "Kapok Tree"
+    ]
+},
+
 
         ocean: {
             title: "Oceans",
