@@ -202,10 +202,11 @@ dialogContent.innerHTML = `
         <div class="dialog-species">
             ${selectedEcosystem.species.map(
                 species => `
-                    <button class="species-card" type="button">
-                        ${species}
-                        <span>Explore species →</span>
-                    </button>
+                   <button
+    class="species-card"
+    type="button"
+    data-species="${species}"
+>
                 `
             ).join("")}
         </div>
@@ -231,6 +232,15 @@ dialogContent.innerHTML = `
                 );
 
                 dialog.showModal();
+                const speciesCards = dialogContent.querySelectorAll(".species-card");
+
+speciesCards.forEach(card => {
+    card.addEventListener("click", () => {
+        const speciesName = card.dataset.species;
+
+        console.log("Selected species:", speciesName);
+    });
+});
 
             });
 
