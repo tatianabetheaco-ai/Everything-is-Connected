@@ -279,7 +279,7 @@ speciesCards.forEach(card => {
 
     <img
         class="dialog-image"
-        src="https://images.unsplash.com/photo-1561731216-c3a4d99437d5?auto=format&fit=crop&w=1600&q=85"
+        src="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/On%C3%A7a_do_Pantanal.jpg/960px-On%C3%A7a_do_Pantanal.jpg"
         alt="Jaguar resting in its natural habitat"
     >
 
