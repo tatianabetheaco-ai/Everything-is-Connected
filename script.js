@@ -165,7 +165,8 @@ const speciesProfiles = {
 
         image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/On%C3%A7a_do_Pantanal.jpg/960px-On%C3%A7a_do_Pantanal.jpg"
     },
-    "Baird's Tapiir": {
+    
+    "Baird's Tapir": {
         scientificName: "Tapirus bairdii",
         subtitle: "THE FOREST GARDENER",
 
