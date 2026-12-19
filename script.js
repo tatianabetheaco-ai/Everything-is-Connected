@@ -157,11 +157,13 @@ const speciesProfiles = {
 
         conservation: "Near Threatened. Jaguars face habitat loss, deforestation, poaching, and conflict with humans.",
 
-        facts: [
+                facts: [
             "Jaguars are excellent swimmers.",
             "Their powerful jaws can crush turtle shells.",
             "Every jaguar has a unique pattern of spots called rosettes."
-        ]
+        ],
+
+        image: "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/On%C3%A7a_do_Pantanal.jpg/960px-On%C3%A7a_do_Pantanal.jpg"
     },
     "Barid's Tapiir": {
         scientificName: "Tapirus bairdii",
