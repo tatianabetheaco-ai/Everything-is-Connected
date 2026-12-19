@@ -40,71 +40,51 @@ document.addEventListener("DOMContentLoaded", () => {
     // ECOSYSTEM INFORMATION
     // =====================================
 
-    const ecosystemData = {
-        rainforest: {
-            name: "Tropical Rainforest",
-            subtitle: "A world of incredible biodiversity",
-            description: "Tropical rainforests are warm, humid environments that support an extraordinary variety of life. Their layered vegetation creates habitats for thousands of species.",
-            species: [
-                "Jaguar — apex predator",
-                "Three-toed sloth — herbivore",
-                "Toucan — fruit eater and seed disperser",
-                "Poison dart frog — insectivore",
-                "Kapok tree — primary producer"
-            ],
-            connection: "Trees provide shelter and food. Sloths depend on vegetation, while toucans spread seeds that help forests regenerate. Jaguars help regulate populations of other animals.",
-            threat: "Deforestation for agriculture, logging, and development destroys habitats and breaks apart ecological connections.",
-            action: "Support sustainable products, protect forest habitats, and learn about rainforest conservation."
-        },
+   
+const ecosystemData = {
 
-        ocean: {
-            name: "Ocean",
-            subtitle: "Life beneath the surface",
-            description: "Ocean ecosystems include coral reefs, open water, deep seas, and coastal habitats. They support an enormous diversity of marine organisms.",
-            species: [
-                "Sea turtle — consumer",
-                "Coral — reef-building animal",
-                "Shark — predator",
-                "Phytoplankton — primary producer",
-                "Parrotfish — algae grazer"
-            ],
-            connection: "Phytoplankton support marine food webs. Parrotfish graze on algae, helping maintain coral reef balance. Coral reefs provide shelter for many marine species.",
-            threat: "Ocean warming, pollution, overfishing, and ocean acidification threaten marine biodiversity.",
-            action: "Reduce plastic waste, make sustainable seafood choices, and support marine conservation."
-        },
+    rainforest: {
+        title: "Tropical Rainforests",
+        subtitle: "THE LUNGS OF OUR PLANET",
+        theme: "rainforest",
+        description: "Tropical rainforests are warm, humid environments filled with extraordinary biodiversity. They provide homes for millions of species and help regulate Earth's climate.",
+        importance: "Rainforests absorb carbon dioxide, store carbon, regulate rainfall, and provide habitats for countless plants and animals.",
+        threats: "Deforestation, agriculture, mining, and climate change are destroying rainforest habitats.",
+        species: "Jaguar • Orangutan • Poison Dart Frog • Harpy Eagle"
+    },
 
-        grassland: {
-            name: "Grassland",
-            subtitle: "An ecosystem built on open spaces",
-            description: "Grasslands are dominated by grasses and other low-growing plants. They support large grazing animals, predators, insects, and underground organisms.",
-            species: [
-                "African elephant — herbivore",
-                "Lion — predator",
-                "Zebra — grazer",
-                "Termite — decomposer",
-                "Native grasses — primary producers"
-            ],
-            connection: "Grasses feed grazing animals. Predators help regulate herbivore populations, while decomposers return nutrients to the soil.",
-            threat: "Agricultural expansion, habitat fragmentation, overgrazing, and invasive plants can disrupt grassland ecosystems.",
-            action: "Protect native grasslands, plant native species, and support habitat restoration."
-        },
+    ocean: {
+        title: "Oceans",
+        subtitle: "LIFE BENEATH THE SURFACE",
+        theme: "ocean",
+        description: "Oceans cover most of Earth's surface and contain an incredible variety of life, from microscopic plankton to enormous whales.",
+        importance: "Oceans regulate global temperatures, produce much of the oxygen we breathe, and support millions of species.",
+        threats: "Plastic pollution, overfishing, ocean warming, and coral bleaching threaten marine ecosystems.",
+        species: "Jellyfish • Hammerhead Shark • Manta Ray • Leafy Seadragon"
+    },
 
-        forest: {
-            name: "Temperate Forest",
-            subtitle: "A changing world through the seasons",
-            description: "Temperate forests experience distinct seasons and contain trees that provide food, shelter, and habitats for a wide range of organisms.",
-            species: [
-                "White-tailed deer — herbivore",
-                "Red fox — predator and omnivore",
-                "Oak tree — primary producer",
-                "Honey mushroom — decomposer",
-                "Woodpecker — insectivore"
-            ],
-            connection: "Oak trees provide food and shelter. Deer eat vegetation, foxes prey on smaller animals, and fungi decompose dead material, returning nutrients to the soil.",
-            threat: "Deforestation, urban development, invasive species, and climate change threaten forest habitats.",
-            action: "Plant native trees, protect woodland habitats, and remove invasive plants responsibly."
-        }
-    };
+    grassland: {
+        title: "Grasslands",
+        subtitle: "WHERE WILDLIFE ROAMS",
+        theme: "grassland",
+        description: "Grasslands are open landscapes dominated by grasses and wildflowers. They support large grazing animals, predators, and countless smaller organisms.",
+        importance: "Grasslands store carbon in their soils, support pollinators, and provide food and shelter for wildlife.",
+        threats: "Agricultural expansion, habitat fragmentation, overgrazing, and invasive species threaten grasslands.",
+        species: "American Bison • Prairie Dog • Cheetah • Monarch Butterfly"
+    },
+
+    forest: {
+        title: "Temperate Forests",
+        subtitle: "A WORLD OF INTERCONNECTION",
+        theme: "forest",
+        description: "Temperate forests experience changing seasons and contain a rich variety of trees, plants, fungi, and animals.",
+        importance: "Forests absorb carbon, protect soil, filter water, and provide essential habitats for wildlife.",
+        threats: "Deforestation, urban development, wildfires, and climate change are putting forest ecosystems at risk.",
+        species: "White-tailed Deer • Red Fox • Black Bear • Great Horned Owl"
+    }
+
+};
+
 
     // Only create the pop-up on pages containing ecosystem cards
     const ecosystemCards = document.querySelectorAll(".ecosystem-card");
