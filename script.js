@@ -199,14 +199,17 @@ dialogContent.innerHTML = `
         <h3>Meet the inhabitants</h3>
         <p>Every organism has a role to play. Explore the species that make this ecosystem possible.</p>
 
-        <div class="dialog-species">
+                <div class="dialog-species">
             ${selectedEcosystem.species.map(
                 species => `
-                   <button
-    class="species-card"
-    type="button"
-    data-species="${species}"
->
+                    <button
+                        class="species-card"
+                        type="button"
+                        data-species="${species}"
+                    >
+                        ${species}
+                        <span>Explore species →</span>
+                    </button>
                 `
             ).join("")}
         </div>
