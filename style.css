@@ -693,5 +693,326 @@ footer a:hover {
         padding: 35px 22px;
     }
 
+    
+/* =================================
+   ECOSYSTEMS PAGE — NEW DESIGN
+================================= */
+
+.ecosystems-page {
+    background: #0c1d18;
+    color: #f1eee4;
+    font-family: 'DM Sans', sans-serif;
+    margin: 0;
+}
+
+/* HEADER */
+
+.ecosystems-page .site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    background: #0c1d18;
+    border-bottom: 1px solid rgba(241, 238, 228, 0.12);
+}
+
+.ecosystems-page .logo {
+    color: #f1eee4;
+    text-decoration: none;
+    font-family: 'Playfair Display', serif;
+    font-size: 21px;
+}
+
+.ecosystems-page .logo span {
+    color: #d6b77a;
+}
+
+.ecosystems-page .main-nav {
+    display: flex;
+    gap: 30px;
+}
+
+.ecosystems-page .main-nav a {
+    color: #b8c3b8;
+    text-decoration: none;
+    font-size: 13px;
+    transition: color 0.3s ease;
+}
+
+.ecosystems-page .main-nav a:hover,
+.ecosystems-page .main-nav a.active {
+    color: #d6b77a;
+}
+
+/* HERO */
+
+.ecosystems-page .ecosystems-hero {
+    padding: 120px 12% 110px;
+    background:
+        linear-gradient(90deg, rgba(8, 24, 18, 0.96), rgba(8, 24, 18, 0.45)),
+        url("https://images.unsplash.com/photo-1448375240586-882707db888b")
+        center 45% / cover;
+}
+
+.ecosystems-page .eyebrow {
+    color: #d6b77a;
+    font-size: 11px;
+    letter-spacing: 3px;
+    font-weight: 600;
+}
+
+.ecosystems-page .ecosystems-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(48px, 7vw, 88px);
+    line-height: 1.08;
+    font-weight: 400;
+    margin: 25px 0;
+}
+
+.ecosystems-page .ecosystems-hero > p:last-child {
+    max-width: 520px;
+    color: #d0d8cf;
+    font-size: 16px;
+    line-height: 1.9;
+}
+
+/* ECOSYSTEM SELECTION */
+
+.ecosystems-page .ecosystems-section {
+    padding: 100px 8%;
+}
+
+.ecosystems-page .section-heading {
+    margin-bottom: 45px;
+}
+
+.ecosystems-page .section-heading h2,
+.ecosystems-page .ecosystem-message h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(34px, 5vw, 52px);
+    font-weight: 400;
+    margin: 15px 0;
+}
+
+.ecosystems-page .section-heading > p:last-child {
+    color: #a9b5a9;
+    line-height: 1.7;
+}
+
+.ecosystems-page .ecosystem-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.ecosystems-page .ecosystem-card {
+    position: relative;
+    min-height: 390px;
+    border: 1px solid rgba(241, 238, 228, 0.12);
+    border-radius: 5px;
+    overflow: hidden;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-start;
+    text-align: left;
+    color: #fff;
+    cursor: pointer;
+    background-size: cover;
+    background-position: center;
+    transition: transform 0.35s ease, border-color 0.35s ease;
+}
+
+.ecosystems-page .ecosystem-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        180deg,
+        rgba(5, 15, 11, 0.12),
+        rgba(5, 15, 11, 0.85)
+    );
+    transition: background 0.35s ease;
+}
+
+.ecosystems-page .ecosystem-card:hover {
+    transform: translateY(-5px);
+    border-color: #d6b77a;
+}
+
+.ecosystems-page .ecosystem-card:hover::before {
+    background: linear-gradient(
+        180deg,
+        rgba(5, 15, 11, 0.05),
+        rgba(5, 15, 11, 0.95)
+    );
+}
+
+.ecosystems-page .rainforest {
+    background-image: url("https://images.unsplash.com/photo-1516026672322-bc52d61a55d5");
+}
+
+.ecosystems-page .ocean {
+    background-image: url("https://images.unsplash.com/photo-1518837695005-2083093ee35b");
+}
+
+.ecosystems-page .grassland {
+    background-image: url("https://images.unsplash.com/photo-1509316785289-025f5b846b35");
+}
+
+.ecosystems-page .forest {
+    background-image: url("https://images.unsplash.com/photo-1448375240586-882707db888b");
+}
+
+.ecosystems-page .ecosystem-number,
+.ecosystems-page .ecosystem-card-text {
+    position: relative;
+    z-index: 1;
+}
+
+.ecosystems-page .ecosystem-number {
+    font-size: 13px;
+    letter-spacing: 2px;
+    color: #e3d3a8;
+}
+
+.ecosystems-page .ecosystem-card-text {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.ecosystems-page .ecosystem-type {
+    color: #e3d3a8;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.ecosystems-page .ecosystem-name {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 4vw, 43px);
+}
+
+.ecosystems-page .ecosystem-explore {
+    color: #e1e5dc;
+    font-size: 12px;
+    margin-top: 8px;
+}
+
+/* CLOSING MESSAGE */
+
+.ecosystems-page .ecosystem-message {
+    padding: 90px 12%;
+    text-align: center;
+    background: #142c24;
+}
+
+.ecosystems-page .ecosystem-message > p:last-child {
+    max-width: 620px;
+    margin: 20px auto 0;
+    color: #b8c3b8;
+    line-height: 1.9;
+}
+
+/* ECOSYSTEM POP-UP */
+
+.ecosystems-page .ecosystem-dialog {
+    width: min(650px, 88%);
+    max-height: 80vh;
+    overflow-y: auto;
+    padding: 45px;
+    color: #f1eee4;
+    background: #142c24;
+    border: 1px solid #657b68;
+    border-radius: 8px;
+}
+
+.ecosystems-page .ecosystem-dialog::backdrop {
+    background: rgba(0, 0, 0, 0.78);
+    backdrop-filter: blur(5px);
+}
+
+.ecosystems-page .dialog-close {
+    display: block;
+    margin-left: auto;
+    background: transparent;
+    border: none;
+    color: #f1eee4;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+.ecosystems-page .ecosystem-dialog h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 400;
+}
+
+.ecosystems-page .ecosystem-dialog p {
+    color: #c2cec2;
+    line-height: 1.8;
+}
+
+/* FOOTER */
+
+.ecosystems-page .site-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 8%;
+    border-top: 1px solid rgba(241, 238, 228, 0.12);
+}
+
+.ecosystems-page .site-footer p {
+    color: #d6b77a;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.ecosystems-page .site-footer a {
+    color: #b8c3b8;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .ecosystems-page .site-header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .ecosystems-page .main-nav {
+        gap: 18px;
+    }
+
+    .ecosystems-page .ecosystems-hero {
+        padding: 85px 8%;
+    }
+
+    .ecosystems-page .ecosystems-section {
+        padding: 70px 6%;
+    }
+
+    .ecosystems-page .ecosystem-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .ecosystems-page .ecosystem-card {
+        min-height: 320px;
+    }
+
+    .ecosystems-page .site-footer {
+        flex-direction: column;
+        gap: 12px;
+    }
+
+    .ecosystems-page .ecosystem-dialog {
+        padding: 25px;
+    }
+}
+
 }
 
