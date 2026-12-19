@@ -133,10 +133,12 @@ forest: {
         "Red Fox",
         "Black Bear",
         "Great Horned Owl",
-        "Eastern Gray Squirrel",
-               "Honey Mushroom"
+        "Eastern Gray Squirrel", 
+        "Honey Mushroom"
     ]
-},
+}
+
+};
 
     // ECOSYSTEM POP-UP
 
