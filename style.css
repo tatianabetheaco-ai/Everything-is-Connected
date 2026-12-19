@@ -1016,3 +1016,84 @@ footer a:hover {
 
 }
 
+
+/* =================================
+   ECOSYSTEM-SPECIFIC POP-UP THEMES
+================================= */
+
+/* DEFAULT POP-UP */
+
+.ecosystems-page .ecosystem-dialog {
+    transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+/* RAINFOREST — EMERALD GREEN */
+
+.ecosystems-page .ecosystem-dialog.theme-rainforest {
+    background: #142c24;
+    border: 1px solid #6f9b68;
+}
+
+.ecosystems-page .ecosystem-dialog.theme-rainforest .eyebrow {
+    color: #a5c98a;
+}
+
+/* OCEAN — MIDNIGHT BLUE */
+
+.ecosystems-page .ecosystem-dialog.theme-ocean {
+    background: #102d40;
+    border: 1px solid #4c9bb5;
+}
+
+.ecosystems-page .ecosystem-dialog.theme-ocean .eyebrow {
+    color: #79cfe0;
+}
+
+.ecosystems-page .ecosystem-dialog.theme-ocean h2,
+.ecosystems-page .ecosystem-dialog.theme-ocean h3 {
+    color: #c4eaf0;
+}
+
+.ecosystems-page .ecosystem-dialog.theme-ocean p {
+    color: #c1dce4;
+}
+
+/* GRASSLAND — GOLDEN EARTH */
+
+.ecosystems-page .ecosystem-dialog.theme-grassland {
+    background: #40351f;
+    border: 1px solid #b69a54;
+}
+
+.ecosystems-page .ecosystem-dialog.theme-grassland .eyebrow {
+    color: #e2c36e;
+}
+
+.ecosystems-page .ecosystem-dialog.theme-grassland h2,
+.ecosystems-page .ecosystem-dialog.theme-grassland h3 {
+    color: #f0d99a;
+}
+
+.ecosystems-page .ecosystem-dialog.theme-grassland p {
+    color: #e2d5b6;
+}
+
+/* TEMPERATE FOREST — AUTUMN EARTH */
+
+.ecosystems-page .ecosystem-dialog.theme-forest {
+    background: #382c25;
+    border: 1px solid #a77c55;
+}
+
+.ecosystems-page .ecosystem-dialog.theme-forest .eyebrow {
+    color: #d5a77b;
+}
+
+.ecosystems-page .ecosystem-dialog.theme-forest h2,
+.ecosystems-page .ecosystem-dialog.theme-forest h3 {
+    color: #e8c7a0;
+}
+
+.ecosystems-page .ecosystem-dialog.theme-forest p {
+    color: #d9c9b8;
+}
