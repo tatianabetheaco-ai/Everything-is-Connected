@@ -321,6 +321,13 @@ speciesCards.forEach(card => {
         </ul>
     </section>
 `;
+        const backButton = dialogContent.querySelector(".back-to-ecosystem");
+
+backButton.addEventListener("click", () => {
+
+    dialogContent.innerHTML = ecosystemContent;
+
+});
 
     });
 });
