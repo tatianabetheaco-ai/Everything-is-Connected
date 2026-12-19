@@ -490,26 +490,23 @@ footer p:first-child {
     letter-spacing: 2px;
 }
 
+
 /* INDIVIDUAL ECOSYSTEM BACKGROUNDS */
 
 .ecosystem-card[data-ecosystem="rainforest"] {
-    background-image:
-        url('https://images.unsplash.com/photo-1516026672322-bc52d61a55d5');
+    background-image: url('https://images.unsplash.com/photo-1448375240586-882707db888b');
 }
 
 .ecosystem-card[data-ecosystem="ocean"] {
-    background-image:
-        url('https://images.unsplash.com/photo-1518837695005-2083093ee35b');
+    background-image: url('https://images.unsplash.com/photo-1779328921661-594caf7e45e3?auto=format&fit=crop&w=1600&q=85');
 }
 
 .ecosystem-card[data-ecosystem="grassland"] {
-    background-image:
-        url('https://images.unsplash.com/photo-1509316785289-025f5b846b35');
+    background-image: url('https://images.unsplash.com/photo-1760715752598-eac7633b472d?auto=format&fit=crop&w=1600&q=85');
 }
 
 .ecosystem-card[data-ecosystem="forest"] {
-    background-image:
-        url('https://images.unsplash.com/photo-1448375240586-882707db888b');
+    background-image: url('https://images.unsplash.com/photo-1792517438102-4d281d6c7ae0?auto=format&fit=crop&w=1600&q=85');
 }
 
 /* ECOSYSTEM INFORMATION */
@@ -850,19 +847,19 @@ footer a:hover {
 }
 
 .ecosystems-page .rainforest {
-    background-image: url("https://images.unsplash.com/photo-1516026672322-bc52d61a55d5");
+    background-image: url("https://images.unsplash.com/photo-1448375240586-882707db888b");
 }
 
 .ecosystems-page .ocean {
-    background-image: url("https://images.unsplash.com/photo-1518837695005-2083093ee35b");
+    background-image: url("https://images.unsplash.com/photo-1779328921661-594caf7e45e3?auto=format&fit=crop&w=1600&q=85");
 }
 
 .ecosystems-page .grassland {
-    background-image: url("https://images.unsplash.com/photo-1509316785289-025f5b846b35");
+    background-image: url("https://images.unsplash.com/photo-1760715752598-eac7633b472d?auto=format&fit=crop&w=1600&q=85");
 }
 
 .ecosystems-page .forest {
-    background-image: url("https://images.unsplash.com/photo-1448375240586-882707db888b");
+    background-image: url("https://images.unsplash.com/photo-1792517438102-4d281d6c7ae0?auto=format&fit=crop&w=1600&q=85");
 }
 
 .ecosystems-page .ecosystem-number,
