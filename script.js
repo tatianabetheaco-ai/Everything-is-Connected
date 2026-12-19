@@ -160,34 +160,62 @@ forest: {
                     return;
                 }
 
-                dialogContent.innerHTML = `
-                <img
-    class="dialog-image"
-    src="${selectedEcosystem.image}"
-    alt="${selectedEcosystem.title} landscape"
->
-                    <p class="eyebrow">${selectedEcosystem.subtitle}</p>
+           
+dialogContent.innerHTML = `
+    <img
+        class="dialog-image"
+        src="${selectedEcosystem.image}"
+        alt="${selectedEcosystem.title} landscape"
+    >
 
-                    <h2>${selectedEcosystem.title}</h2>
+    <div class="dialog-intro">
+        <p class="eyebrow">${selectedEcosystem.subtitle}</p>
+        <h2>${selectedEcosystem.title}</h2>
+        <p>${selectedEcosystem.description}</p>
+    </div>
 
-                    <p>${selectedEcosystem.description}</p>
+    <section class="dialog-section">
+        <span class="section-number">01</span>
+        <h3>Why it matters</h3>
+        <p>${selectedEcosystem.importance}</p>
+    </section>
 
-                    <h3>Why it matters</h3>
-                    <p>${selectedEcosystem.importance}</p>
+    <section class="dialog-section">
+        <span class="section-number">02</span>
+        <h3>Threats to this ecosystem</h3>
+        <p>${selectedEcosystem.threats}</p>
+    </section>
 
-                    <h3>Threats to this ecosystem</h3>
-                    <p>${selectedEcosystem.threats}</p>
+    <section class="dialog-section">
+        <span class="section-number">03</span>
+        <h3>What can we do?</h3>
+        <p>${selectedEcosystem.action}</p>
+    </section>
 
-                    <h3>Meet the inhabitants</h3>
-                    <ul class="dialog-species">
-                        ${selectedEcosystem.species.map(
-                            species => `<li>${species}</li>`
-                        ).join("")}
-                    </ul>
+    <section class="dialog-section">
+        <span class="section-number">04</span>
+        <h3>Meet the inhabitants</h3>
+        <p>Every organism has a role to play. Explore the species that make this ecosystem possible.</p>
 
-                    <h3>What can we do?</h3>
-                    <p>${selectedEcosystem.action}</p>
-                `;
+        <div class="dialog-species">
+            ${selectedEcosystem.species.map(
+                species => `
+                    <button class="species-card" type="button">
+                        ${species}
+                        <span>Explore species →</span>
+                    </button>
+                `
+            ).join("")}
+        </div>
+    </section>
+
+    <section class="dialog-connection">
+        <span class="section-number">05</span>
+        <h3>The Bigger Connection</h3>
+        <p>Every organism is part of a larger network of relationships. When one part of an ecosystem changes, the effects can spread throughout the entire environment. Protecting biodiversity means protecting these connections.</p>
+    </section>
+`;
+
 
                 dialog.classList.remove(
                     "theme-rainforest",
