@@ -162,6 +162,27 @@ const speciesProfiles = {
             "Their powerful jaws can crush turtle shells.",
             "Every jaguar has a unique pattern of spots called rosettes."
         ]
+    },
+    "Barid's Tapiir": {
+        scientificName: "Tapirus bairdii",
+        subtitle: "THE FOREST GARDENER",
+
+        descrpition: "Barid's tapir is the largest land mammal native to Central America. Despite its unusal appearance, it plays an importat role in keeping rainforests healthy.",
+        habitat: "Baird's tapirs live in tropical forests, wetlands, and other areas with dense vegetation. Their range stretches from southern Mexico through Central America into northwestern Colombia.",
+
+        diet: "They are herbivores that eat leaves, fruits, twigs, and aquatic plants. Their flexible snouts help them grab food from plants.",
+
+        role: "Tapirs help forests grow by spreading seeds through their droppings. This helps new plants and trees grow in different areas of the forest.",
+
+        conservation: "Endangered. They face habitat loss, hunting, and roads that fragment their forest habitats.",
+
+        facts: [
+            "Baird's tapirs are excellent swimmers.",
+            "Their long, flexible snouts help them reach leaves and fruit.",
+            "They are sometimes called the gardeners of the forest because they spread seeds."
+        ],
+
+        image: "https://commons.wikimedia.org/wiki/Special:FilePath/Baird%E2%80%99s_tapir.jpg?width=1200"
     }
 
 };
