@@ -1,182 +1,104 @@
-
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>Ecosystem Explorer | Everything Is Connected</title>
-
+    <title>Ecosystems | Everything Is Connected</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
-<body>
+<body class="ecosystems-page">
 
     <header class="site-header">
-        <a href="index.html" class="logo">
-            EVERYTHING IS CONNECTED<span>.</span>
-        </a>
+        <a href="index.html" class="logo">Everything Is Connected<span>.</span></a>
 
-        <nav class="navigation">
+        <nav class="main-nav">
             <a href="index.html">Home</a>
-            <a href="#ecosystems">Explore</a>
-            <a href="#learn">Learn</a>
+            <a href="ecosystems.html" class="active">Ecosystems</a>
+            <a href="index.html#threats">The Threats</a>
         </nav>
     </header>
 
     <main>
-
-        <section class="ecosystem-hero">
-            <p class="eyebrow">DISCOVER THE LIVING WORLD</p>
-
-            <h1>
-                Every ecosystem<br>
-                tells a <span>story.</span>
-            </h1>
-
+        <section class="ecosystems-hero">
+            <p class="eyebrow">THE NATURAL WORLD</p>
+            <h1>Every ecosystem<br>has a story.</h1>
             <p>
-                Explore the environments that sustain life on Earth.
-                Discover the organisms that inhabit them and the
-                connections that hold everything together.
+                From the deepest oceans to the densest forests,
+                every living thing plays a part in keeping our
+                planet alive. Explore the ecosystems that make
+                life on Earth possible.
             </p>
         </section>
 
-
-        <section class="ecosystem-selection" id="ecosystems">
-
-            <p class="eyebrow">01 — CHOOSE YOUR ENVIRONMENT</p>
-
-            <h2>Where would you like to explore?</h2>
-
-            <p class="section-description">
-                Every environment has its own unique collection of
-                species, relationships, and challenges.
-            </p>
+        <section class="ecosystems-section">
+            <div class="section-heading">
+                <p class="eyebrow">EXPLORE THE PLANET</p>
+                <h2>Choose an ecosystem.</h2>
+                <p>Select an environment to discover what makes it unique.</p>
+            </div>
 
             <div class="ecosystem-grid">
 
-                <button class="ecosystem-card"
-                    data-ecosystem="rainforest">
-
+                <button class="ecosystem-card rainforest" data-ecosystem="rainforest">
                     <span class="ecosystem-number">01</span>
-                    <h3>Tropical Rainforest</h3>
-
-                    <p>
-                        A world of towering trees, incredible
-                        biodiversity, and complex food webs.
-                    </p>
-
-                    <span class="explore-label">
-                        EXPLORE →
+                    <span class="ecosystem-card-text">
+                        <span class="ecosystem-type">TROPICAL</span>
+                        <span class="ecosystem-name">Rainforests</span>
+                        <span class="ecosystem-explore">Explore ecosystem ↗</span>
                     </span>
-
                 </button>
 
-
-                <button class="ecosystem-card"
-                    data-ecosystem="ocean">
-
+                <button class="ecosystem-card ocean" data-ecosystem="ocean">
                     <span class="ecosystem-number">02</span>
-                    <h3>Ocean</h3>
-
-                    <p>
-                        Discover underwater ecosystems filled
-                        with extraordinary marine life.
-                    </p>
-
-                    <span class="explore-label">
-                        EXPLORE →
+                    <span class="ecosystem-card-text">
+                        <span class="ecosystem-type">AQUATIC</span>
+                        <span class="ecosystem-name">Oceans</span>
+                        <span class="ecosystem-explore">Explore ecosystem ↗</span>
                     </span>
-
                 </button>
 
-
-                <button class="ecosystem-card"
-                    data-ecosystem="grassland">
-
+                <button class="ecosystem-card grassland" data-ecosystem="grassland">
                     <span class="ecosystem-number">03</span>
-                    <h3>Grassland</h3>
-
-                    <p>
-                        Explore open landscapes where plants,
-                        herbivores, and predators coexist.
-                    </p>
-
-                    <span class="explore-label">
-                        EXPLORE →
+                    <span class="ecosystem-card-text">
+                        <span class="ecosystem-type">TERRESTRIAL</span>
+                        <span class="ecosystem-name">Grasslands</span>
+                        <span class="ecosystem-explore">Explore ecosystem ↗</span>
                     </span>
-
                 </button>
 
-
-                <button class="ecosystem-card"
-                    data-ecosystem="forest">
-
+                <button class="ecosystem-card forest" data-ecosystem="forest">
                     <span class="ecosystem-number">04</span>
-                    <h3>Temperate Forest</h3>
-
-                    <p>
-                        Meet the organisms that depend on
-                        trees, seasonal changes, and healthy soil.
-                    </p>
-
-                    <span class="explore-label">
-                        EXPLORE →
+                    <span class="ecosystem-card-text">
+                        <span class="ecosystem-type">TEMPERATE</span>
+                        <span class="ecosystem-name">Forests</span>
+                        <span class="ecosystem-explore">Explore ecosystem ↗</span>
                     </span>
-
                 </button>
 
             </div>
-
         </section>
 
-
-        <section class="ecosystem-information" id="learn">
-
-            <p class="eyebrow">02 — UNDERSTAND THE CONNECTIONS</p>
-
-            <h2>Nothing exists alone.</h2>
-
+        <section class="ecosystem-message">
+            <p class="eyebrow">THE BIGGER PICTURE</p>
+            <h2>Nothing in nature exists alone.</h2>
             <p>
-                Ecosystems are communities of living organisms
-                interacting with each other and their physical
-                environment.
-
-                A change in one part of an ecosystem can affect
-                countless other organisms.
+                Every species, habitat, and natural process is
+                connected. When one part of an ecosystem changes,
+                the effects can reach far beyond what we see.
             </p>
-
-            <div class="connection-facts">
-
-                <div>
-                    <h3>01</h3>
-                    <p>Every species has a role.</p>
-                </div>
-
-                <div>
-                    <h3>02</h3>
-                    <p>Organisms depend on one another.</p>
-                </div>
-
-                <div>
-                    <h3>03</h3>
-                    <p>Healthy ecosystems support life.</p>
-                </div>
-
-            </div>
-
         </section>
-
     </main>
 
+    <dialog id="ecosystem-dialog" class="ecosystem-dialog">
+        <button class="dialog-close" aria-label="Close dialog">×</button>
+        <div id="dialog-content"></div>
+    </dialog>
 
-    <footer>
+    <footer class="site-footer">
         <p>EVERYTHING IS CONNECTED.</p>
-        <p>One planet. Countless connections. One shared future.</p>
-        <a href="index.html">← Return to homepage</a>
+        <a href="index.html">Back to home ↑</a>
     </footer>
-
 
     <script src="script.js"></script>
 </body>
