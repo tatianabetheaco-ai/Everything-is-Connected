@@ -77,15 +77,15 @@ ocean: {
 
     action: "Reduce single-use plastics, choose sustainably sourced seafood, support marine protected areas, participate in beach and waterway cleanups, and help spread awareness about ocean conservation.",
 
-    species: [
-    "Jellyfish",
-    "Hammerhead Shark",
-    "Manta Ray",
-    "Leafy Seadragon",
-    "Green Sea Turtle",
-    "Giant Pacific Octopus"
-]
-
+      species: [
+        "Jellyfish",
+        "Hammerhead Shark",
+        "Manta Ray",
+        "Leafy Seadragon",
+        "Green Sea Turtle",
+        "Giant Pacific Octopus"
+    ]
+},
 
        
 grassland: {
