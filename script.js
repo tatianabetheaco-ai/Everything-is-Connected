@@ -127,6 +127,7 @@ forest: {
 
     action: "Protect existing forests, plant native trees, avoid introducing invasive species, reduce paper waste, support sustainable forestry, and participate in local habitat restoration projects.",
 
+   
     species: [
         "White-tailed Deer",
         "Red Fox",
@@ -135,8 +136,7 @@ forest: {
         "Eastern Gray Squirrel",
         "Honey Mushroom"
     ]
-}
-
+};
 
     // ECOSYSTEM POP-UP
 
