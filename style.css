@@ -494,7 +494,7 @@ footer p:first-child {
 /* INDIVIDUAL ECOSYSTEM BACKGROUNDS */
 
 .ecosystem-card[data-ecosystem="rainforest"] {
-    background-image: url('https://images.unsplash.com/photo-1448375240586-882707db888b');
+   background-image: url("mandy-choi-_qZ0us4az20-unsplash.jpg");
 }
 
 .ecosystem-card[data-ecosystem="ocean"] {
