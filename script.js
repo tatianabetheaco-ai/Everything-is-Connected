@@ -262,9 +262,17 @@ dialogContent.innerHTML = `
 
 speciesCards.forEach(card => {
     card.addEventListener("click", () => {
-        const speciesName = card.dataset.species;
 
-        console.log("Selected species:", speciesName);
+        const speciesName = card.dataset.species;
+        const profile = speciesProfiles[speciesName];
+
+        if (!profile) {
+            console.log("Species profile coming soon:", speciesName);
+            return;
+        }
+
+        console.log("Opening profile:", speciesName);
+
     });
 });
 
