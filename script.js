@@ -349,7 +349,8 @@ console.log("Available profiles:", Object.keys(speciesProfiles));
         </ul>
     </section>
 `;
-        const backButton = dialogContent.querySelector(".back-to-ecosystem");
+      
+const backButton = dialogContent.querySelector(".back-to-ecosystem");
 
 backButton.addEventListener("click", () => {
 
@@ -357,25 +358,29 @@ backButton.addEventListener("click", () => {
 
     attachSpeciesCardListeners();
 
+});
         });
     });
+});
 }
 
 attachSpeciesCardListeners();
 
-});
-
-        if (closeButton) {
-            closeButton.addEventListener("click", () => {
-                dialog.close();
             });
-        }
-
-        dialog.addEventListener("click", event => {
-            if (event.target === dialog) {
-                dialog.close();
-            }
         });
 
+
+if (closeButton) {
+    closeButton.addEventListener("click", () => {
+        dialog.close();
+    });
+}
+
+dialog.addEventListener("click", event => {
+    if (event.target === dialog) {
+        dialog.close();
     }
+});
+
+}
 });
