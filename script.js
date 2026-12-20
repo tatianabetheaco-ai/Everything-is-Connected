@@ -290,7 +290,8 @@ speciesCards.forEach(card => {
 
         const speciesName = card.dataset.species;
         const profile = speciesProfiles[speciesName];
-
+console.log("Clicked species:", speciesName);
+console.log("Available profiles:", Object.keys(speciesProfiles));
         if (!profile) {
             console.log("Species profile coming soon:", speciesName);
             return;
