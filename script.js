@@ -355,14 +355,15 @@ backButton.addEventListener("click", () => {
 
     dialogContent.innerHTML = ecosystemContent;
 
-});
-
-    });
-});
-
-            });
+    attachSpeciesCardListeners();
 
         });
+    });
+}
+
+attachSpeciesCardListeners();
+
+});
 
         if (closeButton) {
             closeButton.addEventListener("click", () => {
@@ -377,5 +378,4 @@ backButton.addEventListener("click", () => {
         });
 
     }
-
 });
