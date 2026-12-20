@@ -361,7 +361,7 @@ backButton.addEventListener("click", () => {
 });
         });
     });
-});
+};
 }
 
 attachSpeciesCardListeners();
