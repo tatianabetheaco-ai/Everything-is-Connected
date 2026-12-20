@@ -367,7 +367,7 @@ backButton.addEventListener("click", () => {
 attachSpeciesCardListeners();
 
             });
-        });
+        };
 
 
 if (closeButton) {
