@@ -283,7 +283,9 @@ dialogContent.innerHTML = `
 
                 dialog.showModal();
                 const ecosystemContent = dialogContent.innerHTML;
-                const speciesCards = dialogContent.querySelectorAll(".species-card");
+               function attachSpeciesCardListeners() {
+
+    const speciesCards = dialogContent.querySelectorAll(".species-card");
 
 speciesCards.forEach(card => {
     card.addEventListener("click", () => {
