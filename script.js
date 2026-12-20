@@ -383,4 +383,4 @@ dialog.addEventListener("click", event => {
 });
 
 })
-});
+);
